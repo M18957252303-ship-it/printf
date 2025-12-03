@@ -1,0 +1,18 @@
+# **************************************************************************** #
+#                                                                              #
+#                                                         :::      ::::::::    #
+#    question                                           :+:      :+:    :+:    #
+#                                                     +:+ +:+         +:+      #
+#    By: lema <marvin@42.fr>                        +#+  +:+       +#+         #
+#                                                 +#+#+#+#+#+   +#+            #
+#    Created: 2025/11/18 21:51:24 by lema              #+#    #+#              #
+#    Updated: 2025/11/18 21:56:49 by lema             ###   ########.fr        #
+#                                                                              #
+# **************************************************************************** #
+
+1.can i write return (ft_print_str("(nil)"));
+2.understand how that recursion works and why casting to long has error when i use while loop instead recursion.(may due to the byte size?)
+3.can i return(the function itself)eg.ft_print_str
+4.check the different cases of % && %%
+5.why my xXfunction can handle MAXunsigned integer but the original one shows error. 
+6.in printinteger, if i cast i to long int, will it handle the number out of the range i should handle. eg, when pass a longint which should alone with %ld, but it may can be print with my %d?
